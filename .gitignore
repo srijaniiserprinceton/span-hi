@@ -1,0 +1,7 @@
+__pycache__
+*.pdf
+*.key
+*.png
+*.txt
+deprecated/
+span_hi.egg-info/
