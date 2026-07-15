@@ -5,3 +5,4 @@ __pycache__
 *.txt
 deprecated/
 span_hi.egg-info/
+.DS_Store

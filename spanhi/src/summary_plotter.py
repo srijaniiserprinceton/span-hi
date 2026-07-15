@@ -223,7 +223,7 @@ def plot_summary_figure(
             label="background"
         )
 
-        a.set_xlim(0.5, 10)
+        a.set_xlim(1e-5, 10)
         a.set_ylim(0, 1 + np.nanmax(np.log10(zfull)))
         a.set_ylabel("log10 DEF")
 

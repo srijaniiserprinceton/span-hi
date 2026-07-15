@@ -428,10 +428,10 @@ if __name__=='__main__':
 
     num_population_pcore = 'single'
     # time index we are interested in
-    first_tidx = 10
-    last_tidx = 100 #spi_load.rates_to_def(data_p2x).shape[0] - 10
+    first_tidx = 4282 #10
+    last_tidx = 4282 + 1 #spi_load.rates_to_def(data_p2x).shape[0] - 10
     stride = 1
-    plot_summary = False
+    plot_summary = True
 
     # the ions we are interested in fitting in the foreground to get the background
     # for now, we only use proton and helium, core and beam populations
